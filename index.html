@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Customer Feedback</title>
+  </head>
+  <body>
+    <div id="panel" class="panel-container">
+      <h2>How satisfied are you with our <br />customer support?</h2>
+
+      <div class="ratings-container">
+        <div class="rating">
+          <img
+            src="https://img.icons8.com/external-neu-royyan-wijaya/64/000000/external-emoji-neumojis-smiley-neu-royyan-wijaya-17.png"
+            alt="unhappy"
+          />
+          <small>Unhappy</small>
+          <span class="count">0</span>
+        </div>
+
+        <div class="rating">
+          <img
+            src="https://img.icons8.com/external-neu-royyan-wijaya/64/000000/external-emoji-neumojis-smiley-neu-royyan-wijaya-3.png"
+            alt="neutral"
+          />
+          <small>Neutral</small>
+          <span class="count">0</span>
+        </div>
+
+        <div class="rating active">
+          <img
+            src="https://img.icons8.com/external-neu-royyan-wijaya/64/000000/external-emoji-neumojis-smiley-neu-royyan-wijaya-30.png"
+            alt="satisfied"
+          />
+          <small>Satisfied</small>
+          <span class="count">0</span>
+        </div>
+      </div>
+
+      <textarea
+        id="feedbackText"
+        placeholder="Write your feedback (optional)..."
+      ></textarea>
+
+      <div class="buttons">
+        <button class="btn" id="send">Send Review</button>
+        <button class="btn reset" id="reset">Reset</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
